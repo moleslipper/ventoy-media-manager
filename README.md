@@ -55,7 +55,6 @@ CGO_ENABLED=0 go build \
 
 ## Documentation
 
-- `начальное описание проекта.md` — project description and preliminary technical specification (in Russian)
 - `docs/ARCHITECTURE.md` — architecture (planned)
 - `docs/CATALOG.md` — catalog format (planned)
 - `docs/DEVICE-MANIFEST.md` — `.ventoy-media.json` format (planned)
@@ -124,7 +123,6 @@ CGO_ENABLED=0 go build \
 
 ## Документация
 
-- `начальное описание проекта.md` — проектное описание и предварительное ТЗ
 - `docs/ARCHITECTURE.md` — архитектура (планируется)
 - `docs/CATALOG.md` — формат каталога (планируется)
 - `docs/DEVICE-MANIFEST.md` — формат `.ventoy-media.json` (планируется)
